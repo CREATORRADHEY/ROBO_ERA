@@ -37,9 +37,9 @@ def get_robot_response(message, unit_id):
             return response.text
         except Exception as e:
             print(f"Primary model failed: {e}. Trying fallback...")
-            # Fallback to 1.5 Flash Latest
+            # Fallback to 1.5 Flash
             model = genai.GenerativeModel(
-                model_name="gemini-1.5-flash-latest",
+                model_name="gemini-1.5-flash",
                 system_instruction=system_instruction
             )
             chat = model.start_chat(history=[])
