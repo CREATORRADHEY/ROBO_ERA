@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS_ROBOTICS // DASHBOARD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.5/build/spline-viewer.js"></script>
+</head>
+<body>
+
+    <!-- Background Grid (Fixed) -->
+    <div class="grid-overlay"></div>
+    <div class="vignette"></div>
+
+    <!-- Fixed UI Header -->
+    <header class="fixed-header">
+        <div class="logo">
+            <span class="icon">◈</span>
+            <span class="text">NEXUS_ROBOTICS</span>
+        </div>
+        <div class="status-bar">
+            <span class="status-text">SYSTEM: <span class="online">ONLINE</span></span>
+            <div class="current-unit-display">UNIT: <span id="active-unit">MAIN_CORE</span></div>
+            <div class="battery-indicator">
+                <div class="level"></div>
+            </div>
+            
+            <!-- Header Controls -->
+            <div class="header-controls" style="pointer-events: auto; display: flex; align-items: center; gap: 15px;">
+                <button id="reboot-btn" class="cyber-btn small" style="font-size: 0.7rem; padding: 5px 10px;">
+                    <span class="btn-content">INIT_SYSTEM</span>
+                </button>
+                <button id="global-voice-toggle" class="voice-toggle-btn">
+                    VOICE: <span id="voice-status">OFF</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Scroll Container -->
+    <main class="scroll-container">
+
+        <!-- Section 1: Main Robot -->
+        <section class="robot-section active" id="section-main" data-unit="MAIN_CORE">
+            <div class="canvas-container">
+                <spline-viewer url="https://prod.spline.design/mMnAkrctZ7uvI9Hh/scene.splinecode"></spline-viewer>
+            </div>
+            
+            <div class="ui-layer section-ui">
+                <div class="hero-content">
+                    <div class="glitch-wrapper">
+                        <h1 class="glitch" data-text="NEXT_GEN">NEXT_GEN</h1>
+                    </div>
+                    <h2 class="sub-title">AUTONOMOUS UNITS</h2>
+                    <p class="description">
+                        Advanced AI integration. Superior mobility. The future of automation is here.
+                    </p>
+                    <button class="cyber-btn">
+                        <span class="btn-content">INITIATE SEQUENCE</span>
+                        <span class="btn-glitch"></span>
+                    </button>
+                </div>
+
+                <div class="specs-panel">
+                    <h3>UNIT_SPECS</h3>
+                    <ul>
+                        <li><span>MODEL</span> <span>X-77</span></li>
+                        <li><span>CORE</span> <span>QUANTUM_V3</span></li>
+                        <li><span>STATUS</span> <span>READY</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Unit Alpha -->
+        <section class="robot-section" id="section-alpha" data-unit="UNIT_ALPHA">
+            <div class="canvas-container">
+                <spline-viewer url="https://prod.spline.design/n72KeWM5kZum9OWW/scene.splinecode"></spline-viewer>
+            </div>
+            
+            <div class="ui-layer section-ui reverse-layout">
+                <div class="hero-content">
+                    <div class="glitch-wrapper">
+                        <h1 class="glitch" data-text="UNIT_ALPHA">UNIT_ALPHA</h1>
+                    </div>
+                    <h2 class="sub-title">RECONNAISSANCE</h2>
+                    <p class="description">
+                        High-velocity data interception. Stealth protocols active.
+                    </p>
+                    <button class="cyber-btn">
+                        <span class="btn-content">VIEW LOGS</span>
+                        <span class="btn-glitch"></span>
+                    </button>
+                </div>
+
+                <div class="specs-panel">
+                    <h3>UNIT_SPECS</h3>
+                    <ul>
+                        <li><span>SPEED</span> <span>MACH 2</span></li>
+                        <li><span>STEALTH</span> <span>ACTIVE</span></li>
+                        <li><span>RANGE</span> <span>GLOBAL</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Unit Beta -->
+        <section class="robot-section" id="section-beta" data-unit="UNIT_BETA">
+            <div class="canvas-container">
+                <spline-viewer url="https://prod.spline.design/WNOGNzEV4gyzqI5V/scene.splinecode"></spline-viewer>
+            </div>
+            
+            <div class="ui-layer section-ui">
+                <div class="hero-content">
+                    <div class="glitch-wrapper">
+                        <h1 class="glitch" data-text="UNIT_BETA">UNIT_BETA</h1>
+                    </div>
+                    <h2 class="sub-title">HEAVY ENFORCER</h2>
+                    <p class="description">
+                        Maximum durability. Crowd control and defense specialization.
+                    </p>
+                    <button class="cyber-btn">
+                        <span class="btn-content">DEPLOY SHIELD</span>
+                        <span class="btn-glitch"></span>
+                    </button>
+                </div>
+
+                <div class="specs-panel">
+                    <h3>UNIT_SPECS</h3>
+                    <ul>
+                        <li><span>ARMOR</span> <span>TITANIUM</span></li>
+                        <li><span>FORCE</span> <span>5000N</span></li>
+                        <li><span>MODE</span> <span>DEFENSE</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Unit Gamma -->
+        <section class="robot-section" id="section-gamma" data-unit="UNIT_GAMMA">
+            <div class="canvas-container">
+                <spline-viewer url="https://prod.spline.design/B7c-KYHG4WxAnjz0/scene.splinecode"></spline-viewer>
+            </div>
+            
+            <div class="ui-layer section-ui reverse-layout">
+                <div class="hero-content">
+                    <div class="glitch-wrapper">
+                        <h1 class="glitch" data-text="UNIT_GAMMA">UNIT_GAMMA</h1>
+                    </div>
+                    <h2 class="sub-title">SUPPORT DRONE</h2>
+                    <p class="description">
+                        Nanotech repair swarms. Infinite energy loop.
+                    </p>
+                    <button class="cyber-btn">
+                        <span class="btn-content">START REPAIR</span>
+                        <span class="btn-glitch"></span>
+                    </button>
+                </div>
+
+                <div class="specs-panel">
+                    <h3>UNIT_SPECS</h3>
+                    <ul>
+                        <li><span>REPAIR</span> <span>99.9%</span></li>
+                        <li><span>ENERGY</span> <span>SOLAR</span></li>
+                        <li><span>AI</span> <span>MEDIC_V1</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Fixed Footer -->
+    <footer class="fixed-footer">
+        <div class="loading-bar-container">
+            <div class="loading-text">SYNCING DATA...</div>
+            <div class="loading-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL TO SCAN</span>
+            <div class="arrow-down"></div>
+        </div>
+        <div class="copyright">
+            © 2024 NEXUS CORP.
+        </div>
+    </footer>
+
+
+
+    <!-- Boot Screen Overlay -->
+    <div id="boot-screen" class="boot-screen">
+        <div class="boot-content">
+            <div id="boot-log"></div>
+            <span class="cursor">_</span>
+        </div>
+    </div>
+
+    <!-- Hacking Overlay -->
+    <div class="hacking-overlay"></div>
+
+    <!-- Chat Interface -->
+    <div class="chat-widget">
+        <button id="chat-toggle" class="cyber-btn small">
+            <span class="btn-content">TERMINAL_ACCESS</span>
+        </button>
+        
+        <div class="chat-window hidden" id="chat-window">
+            <div class="chat-header">
+                <span>// NEURAL_LINK_V1.0</span>
+                <button id="chat-close">X</button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message system">
+                    > SYSTEM: CONNECTION ESTABLISHED.<br>
+                    > IDENTIFY YOURSELF.
+                </div>
+            </div>
+            <div class="chat-input-area">
+            <span class="prompt-char">&gt;</span>
+            <input type="text" id="chat-input" placeholder="ENTER COMMAND..." autocomplete="off">
+            <button id="mic-btn" class="mic-btn">🎤</button>
+        </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
