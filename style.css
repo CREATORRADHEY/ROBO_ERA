@@ -351,11 +351,31 @@ body {
 
 /* Responsive */
 @media (max-width: 900px) {
+    .fixed-header {
+        padding: 1rem;
+        flex-direction: column;
+        gap: 0.5rem;
+        background: rgba(5,5,5,0.95);
+    }
+
+    .status-bar {
+        width: 100%;
+        justify-content: space-between;
+        font-size: 0.7rem;
+        gap: 0.5rem;
+        min-width: auto;
+    }
+
+    .current-unit-display {
+        width: auto;
+    }
+
     .section-ui {
         flex-direction: column;
-        justify-content: center;
-        gap: 2rem;
-        padding-top: 4rem;
+        justify-content: flex-end; /* Push content to bottom */
+        gap: 1rem;
+        padding-top: 120px; /* Space for header */
+        padding-bottom: 80px; /* Space for footer */
     }
     
     .section-ui.reverse-layout {
@@ -364,16 +384,66 @@ body {
 
     .hero-content, .section-ui.reverse-layout .hero-content {
         text-align: center;
-        transform: translateY(20px);
+        transform: none;
         margin: 0 auto;
+        width: 100%;
+        opacity: 1;
+    }
+
+    .glitch {
+        font-size: 2.5rem; /* Smaller title */
+    }
+
+    .sub-title {
+        font-size: 1.2rem;
     }
 
     .description, .section-ui.reverse-layout .description {
         border: none;
-        border-bottom: 3px solid var(--neon-blue);
+        border-top: 1px solid var(--neon-blue);
+        border-bottom: 1px solid var(--neon-blue);
         padding: 1rem;
+        font-size: 0.9rem;
+        background: rgba(0,0,0,0.7);
+        margin-bottom: 1rem;
     }
 
+    .specs-panel {
+        transform: none !important;
+        opacity: 1 !important;
+        width: 100%;
+        margin-top: 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(5,5,5,0.8);
+    }
+
+    .section-ui.reverse-layout .specs-panel {
+        transform: none !important;
+    }
+
+    /* Adjust Chat for Mobile */
+    .chat-widget {
+        bottom: 1rem;
+        right: 1rem;
+    }
+
+    .chat-window {
+        width: calc(100vw - 2rem);
+        right: -1rem; /* Offset the parent right padding */
+        bottom: 50px;
+        height: 60vh;
+    }
+    
+    .fixed-footer {
+        padding: 1rem;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .loading-bar-container {
+        width: 100%;
+    }
 }
 
 /* --- Chat Interface --- */
