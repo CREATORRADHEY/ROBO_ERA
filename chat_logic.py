@@ -6,7 +6,7 @@ import os
 
 def get_robot_response(message, unit_id):
     # WARNING: Hardcoding API keys is not secure for production. Use environment variables.
-    api_key = "AIzaSyAynRGBW5cCRAGVOqwb_Km70xErz8OXhOc" 
+    api_key = "YOUR_GEMINI_API_KEY" 
     
     if not api_key:
         return "ERROR: API_KEY_MISSING. Please set GEMINI_API_KEY environment variable."
